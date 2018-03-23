@@ -18,7 +18,7 @@ ABI是Ethereum的一种合约间调用时或消息发送时的一个消息格式
 
 	1.为sendTransaction会改变合约状态（需要Ethereum挖矿）的方法，提供向前端UI返回参数的功能
 	2.异步向前端UI触发数据变化事件
-	3.廉价的sotrage存储机制
+	3.廉价的storage存储机制
 
 其中event可以定义带有indexed定义的参数(最多定义三个),如`event Transfer(address indexed from, address indexed to, uint256 value)`这样，前端可以仅仅监控特定from，特定to的事件变化。
 
