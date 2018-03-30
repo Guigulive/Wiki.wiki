@@ -17,15 +17,15 @@ ENS系统包括 the registry, and resolvers
 
 the registry：ENS注册表是一个智能合约，主要包括信息如下：
 		
-		域名对应的拥有者
-		域名对应的解析器
-		域名下对应的TTL（time to live）记录
+	域名对应的拥有者
+	域名对应的解析器
+	域名下对应的TTL（time to live）记录
 		
 域名的拥有者可以是外部账户或者合约，其有关操作如下：
 	
-		为域名设置解析器，ttl
-		转移域名所有权至其他地址
-		分配子域名	
+	为域名设置解析器，ttl
+	转移域名所有权至其他地址
+	分配子域名	
 			
 Resolvers:解析器负责将域名转换为对应的信息，比如Ethereum address, Swarm content hash；
 
